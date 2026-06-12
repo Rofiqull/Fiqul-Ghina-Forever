@@ -1,0 +1,7 @@
+cd relationship-journal
+git init
+git add .
+git commit -m "Initial commit: Relationship Reflection Journal"
+git branch -M main
+git remote add origin https://github.com/Rofiqull/REPO_NAME.git
+git push -u origin main
